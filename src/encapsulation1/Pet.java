@@ -1,4 +1,4 @@
-package encapsulation;
+package encapsulation1;
 public class Pet {
     private String type;
     private String name;

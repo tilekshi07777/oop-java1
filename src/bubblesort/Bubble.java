@@ -1,3 +1,5 @@
+package bubblesort;
+
 import java.util.Scanner;
 
 public class Bubble {
